@@ -15,8 +15,9 @@ import (
 
 func Example_mlkem_encrypt_decrypt() {
 	// ML-KEM is a post-quantum key encapsulation mechanism standardized
-	// in FIPS 203. The JOSE binding (draft-ietf-jose-pqc-kem) defines
+	// in FIPS 203. The superseded JOSE draft-ietf-jose-pqc-kem-05 defines
 	// four key encryption algorithms:
+	// The current JOSE HPKE draft uses different, incompatible algorithms.
 	//
 	//   - ML-KEM-768          (direct mode, NIST Level 3)
 	//   - ML-KEM-1024         (direct mode, NIST Level 5)

@@ -8,9 +8,10 @@ require (
 	github.com/decred/dcrd/dcrec/secp256k1/v4 v4.4.1
 	github.com/emmansun/gmsm v0.45.4
 	github.com/jwx-go/asmbase64/v4 v4.0.3
-	github.com/jwx-go/compsig/v4 v4.0.6
+	github.com/jwx-go/compsig/v4 v4.1.0
 	github.com/jwx-go/ed448/v4 v4.0.5
 	github.com/jwx-go/es256k/v4 v4.0.4
+	github.com/jwx-go/hpkepq/v4 v4.0.0
 	github.com/jwx-go/jwkfetch/v4 v4.0.4
 	github.com/jwx-go/jwxfilter/v4 v4.0.4
 	github.com/jwx-go/mldsa/v4 v4.0.6
@@ -18,12 +19,12 @@ require (
 	github.com/jwx-go/reddy-pqchpke/v4 v4.0.4
 	github.com/jwx-go/x448/v4 v4.0.5
 	github.com/lestrrat-go/httprc/v3 v3.0.6
-	github.com/lestrrat-go/jwx/v4 v4.6.0
+	github.com/lestrrat-go/jwx/v4 v4.7.2
 )
 
 require (
 	github.com/lestrrat-go/blackmagic v1.0.4 // indirect
-	github.com/lestrrat-go/dsig v1.4.0 // indirect
+	github.com/lestrrat-go/dsig v1.5.0 // indirect
 	github.com/lestrrat-go/dsig-circl-ed448 v1.0.0 // indirect
 	github.com/lestrrat-go/dsig-secp256k1 v1.0.0 // indirect
 	github.com/lestrrat-go/httpcc v1.0.1 // indirect
