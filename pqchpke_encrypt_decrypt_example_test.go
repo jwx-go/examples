@@ -22,8 +22,9 @@ func Example_pqchpke_encrypt_decrypt() {
 	// Encryption: HPKE encrypts the CEK, and the CEK then encrypts the
 	// payload using the JWE content encryption algorithm.
 	//
-	// Note: the underlying draft is an individual submission, not yet
-	// WG-adopted. Wire formats and algorithm identifiers may change.
+	// The underlying draft expired and was replaced by the JOSE HPKE PQ
+	// draft. Its HPKE-10-KE identifier names a different suite. Do not
+	// import reddy-pqchpke and hpkepq in the same program.
 
 	// Generate a hybrid key pair. The 32-byte seed inside the private key
 	// deterministically derives both the X25519 component and the

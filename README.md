@@ -134,18 +134,25 @@ The topical index below lists every example file by purpose. Filenames follow `<
 Each extension is a separate module under `github.com/jwx-go/*`. Import for side effects.
 
 ### Post-quantum signatures (ML-DSA)
-- [Sign / verify](./mldsa_sign_verify_example_test.go) — ML-DSA-44/65/87 via `github.com/jwx-go/mldsa/v4`
-- [JWK round-trip](./mldsa_jwk_example_test.go) — AKP key type, `"alg"` field requirement
-- [Export to raw key](./mldsa_export_example_test.go)
+- [Sign / verify (Go 1.27)](./mldsa_sign_verify_go127_example_test.go) and [Go 1.26](./mldsa_sign_verify_pre_go127_example_test.go)
+- [JWK round-trip (Go 1.27)](./mldsa_jwk_go127_example_test.go) and [Go 1.26](./mldsa_jwk_pre_go127_example_test.go)
+- [Export to raw key (Go 1.27)](./mldsa_export_go127_example_test.go) and [Go 1.26](./mldsa_export_pre_go127_example_test.go)
+- [Sign with an opaque ML-DSA signer](./mldsa_crypto_signer_go127_example_test.go) — Go 1.27 and jwx v4.7.2
 
 ### Post-quantum key encapsulation (ML-KEM)
-- [Encrypt / decrypt](./mlkem_encrypt_decrypt_example_test.go) — ML-KEM-768/1024 via `github.com/jwx-go/mlkem/v4`
+- [Encrypt / decrypt](./mlkem_encrypt_decrypt_example_test.go) — superseded JOSE ML-KEM draft
 
 ### Hybrid PQ HPKE
-- [Encrypt / decrypt](./pqchpke_encrypt_decrypt_example_test.go) — via `github.com/jwx-go/reddy-pqchpke/v4` (experimental)
+- [Encrypt / decrypt](./hpkepq/hpkepq_encrypt_decrypt_example_test.go) — current JOSE PQ HPKE draft
+- [Encrypt / decrypt](./pqchpke_encrypt_decrypt_example_test.go) — expired Reddy draft
+
+The modules register conflicting `HPKE-10-KE` algorithms. Do not import both in one program.
+The examples use separate packages so each test runs in its own process.
 
 ### Composite signatures
 - [Sign / verify](./compsig_sign_verify_example_test.go) — ML-DSA + classical via `github.com/jwx-go/compsig/v4` (experimental)
+- [Export a draft-format private key](./compsig_export_draft_example_test.go) — ML-DSA-65-ES384 and draft-07 encoding
+- [Verify an older signature](./compsig_verify_legacy_example_test.go) — opt in to v4.0.6 compatibility
 
 ### Niche curves
 - [ES256K (secp256k1)](./jws_sign_es256k_example_test.go) — see JWS Sign section
