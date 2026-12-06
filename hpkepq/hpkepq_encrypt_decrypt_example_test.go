@@ -1,4 +1,4 @@
-package hpkepq_test
+package examples_test
 
 import (
 	"fmt"
