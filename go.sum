@@ -5,8 +5,8 @@ github.com/cloudflare/circl v1.6.5/go.mod h1:h5LNyxAc5nTue9DS5jT+48en2PSDYt3zdGn
 github.com/davecgh/go-spew v1.1.0/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
 github.com/decred/dcrd/dcrec/secp256k1/v4 v4.4.1 h1:5RVFMOWjMyRy8cARdy79nAmgYw3hK/4HUq48LQ6Wwqo=
 github.com/decred/dcrd/dcrec/secp256k1/v4 v4.4.1/go.mod h1:ZXNYxsqcloTdSy/rNShjYzMhyjf0LaoftYK0p+A3h40=
-github.com/emmansun/gmsm v0.45.4 h1:8JGSr/aos2cnU75keyXgKV9Vri633y0522jlvR4Qa78=
-github.com/emmansun/gmsm v0.45.4/go.mod h1:1wuVNp9NKEbJxv9bwHFgQdhv62ztAnUIiDqR8uvMau4=
+github.com/emmansun/gmsm v0.45.5 h1:Y7sM6hcQgppGKNvWGHcGXPI0xKxU98ktxvPJ7h6XSRc=
+github.com/emmansun/gmsm v0.45.5/go.mod h1:1wuVNp9NKEbJxv9bwHFgQdhv62ztAnUIiDqR8uvMau4=
 github.com/jwx-go/asmbase64/v4 v4.0.3 h1:RRQDvI5iOLzsjsT2Y+31Xt3Y5hSPf0GjT1MmeDtnsrE=
 github.com/jwx-go/asmbase64/v4 v4.0.3/go.mod h1:3KAEn9Tae/5/QJ9oaTWYW0RNhHjXBnOSAVfzcqK+5LY=
 github.com/jwx-go/compsig/v4 v4.1.0 h1:CFex1l1yvjHI4crDV8dPEZCD807Yu6R3Lzane5BDqko=
